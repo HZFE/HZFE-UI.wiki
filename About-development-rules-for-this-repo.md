@@ -8,4 +8,4 @@
     minor + 0.1.0
     major + 1.0.0
     ```
-    Want more details, check [here](https://github.com/conventional-changelog/conventional-changelog/blob/master/packages/conventional-recommended-bump/index.js).
+    Want more details, check [here](https://docs.npmjs.com/cli/version).
